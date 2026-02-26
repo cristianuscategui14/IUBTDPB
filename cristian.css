@@ -1,0 +1,19 @@
+h1{
+    color: rgba(165,42 ,124 , 0.76);
+    font-size: 90 px;
+    text-align: center;
+}
+div{
+    background: aqua;
+    background-color: aqua;
+
+}
+p{
+    color: rgba(165,42 ,124 , 0.76);
+    font-size: 90 px;
+    text-align: center;
+}
+body{
+    background-color: black;
+    background-image: url(sddefault.jpg) ;
+}
